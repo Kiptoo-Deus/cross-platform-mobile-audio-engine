@@ -1,0 +1,68 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.6.0"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "audioengine",
+					"targetIndexes" : 
+					[
+						0,
+						1
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "audio_engine_core::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-audio_engine_core-Debug-7c943c02d8e67c763616.json",
+					"name" : "audio_engine_core",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "audioengine::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-audioengine-Debug-3c68266e6a8d8eef3bee.json",
+					"name" : "audioengine",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/Users/joel/Documents/GitHub/Cross-Platform Mobile Audio Engine/apps/android/app/.cxx/Debug/4m6u6a3a/arm64-v8a",
+		"source" : "/Users/joel/Documents/GitHub/Cross-Platform Mobile Audio Engine/apps/android/app/src/main/cpp"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 1
+	}
+}

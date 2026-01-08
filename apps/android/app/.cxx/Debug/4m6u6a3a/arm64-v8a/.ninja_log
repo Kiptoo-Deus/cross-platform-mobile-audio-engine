@@ -1,0 +1,6 @@
+# ninja log v5
+2	11041	1767896109	CMakeFiles/audioengine.dir/Users/joel/Documents/GitHub/Cross-Platform_Mobile_Audio_Engine/platform/android/audio_engine_jni.cpp.o	dbc8fa11de64198a
+1	11092	1767896109	CMakeFiles/audioengine.dir/Users/joel/Documents/GitHub/Cross-Platform_Mobile_Audio_Engine/platform/android/android_audio_backend.cpp.o	7c469a00d7ac667d
+2	11092	1767896109	CMakeFiles/audio_engine_core.dir/Users/joel/Documents/GitHub/Cross-Platform_Mobile_Audio_Engine/core/audio_engine.cpp.o	9d1cf51dda1767eb
+11092	14006	1767896112	libaudio_engine_core.a	e3ad4d3c359abb70
+14006	19973	1767896118	/Users/joel/Documents/GitHub/Cross-Platform Mobile Audio Engine/apps/android/app/build/intermediates/cxx/Debug/4m6u6a3a/obj/arm64-v8a/libaudioengine.so	1c568cdc6a939961
